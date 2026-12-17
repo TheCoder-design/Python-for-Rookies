@@ -1,2 +1,2 @@
-# Python-for-Rookies
+# Software-Development
 Set of Interactive Coding Exercices and Fun Projects for Those starting out the Developer Journey along with Python.
